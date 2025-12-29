@@ -1,0 +1,85 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "exercices9",
+            "request": "launch",
+            "mainClass": "exercices9",
+            "projectName": "les chaines_ce9b03ab"
+        },
+        {
+            "type": "java",
+            "name": "exercice8",
+            "request": "launch",
+            "mainClass": "exercice8",
+            "projectName": "les chaines_ce9b03ab"
+        },
+        {
+            "type": "java",
+            "name": "ex7",
+            "request": "launch",
+            "mainClass": "ex7",
+            "projectName": "les chaines_ce9b03ab"
+        },
+        {
+            "type": "java",
+            "name": "ex6",
+            "request": "launch",
+            "mainClass": "ex6",
+            "projectName": "les chaines_ce9b03ab"
+        },
+        {
+            "type": "java",
+            "name": "exercice4_1",
+            "request": "launch",
+            "mainClass": "exercice4_1",
+            "projectName": "les chaines_ce9b03ab"
+        },
+        {
+            "type": "java",
+            "name": "ex5",
+            "request": "launch",
+            "mainClass": "ex5",
+            "projectName": "les chaines_ce9b03ab"
+        },
+        {
+            "type": "java",
+            "name": "ex4",
+            "request": "launch",
+            "mainClass": "ex4",
+            "projectName": "les chaines_ce9b03ab"
+        },
+        {
+            "type": "java",
+            "name": "ex3string",
+            "request": "launch",
+            "mainClass": "ex3string",
+            "projectName": "les chaines_ce9b03ab"
+        },
+        {
+            "type": "java",
+            "name": "sisirbuffer",
+            "request": "launch",
+            "mainClass": "sisirbuffer",
+            "projectName": "les chaines_ce9b03ab"
+        },
+        {
+            "type": "java",
+            "name": "string",
+            "request": "launch",
+            "mainClass": "string",
+            "projectName": "les chaines_ce9b03ab"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Launch Chrome against localhost",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}
