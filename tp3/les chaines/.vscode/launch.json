@@ -6,6 +6,7 @@
     "configurations": [
         {
             "type": "java",
+<<<<<<< HEAD
             "name": "exercices9",
             "request": "launch",
             "mainClass": "exercices9",
@@ -34,6 +35,8 @@
         },
         {
             "type": "java",
+=======
+>>>>>>> 192b6961ce06947229931271f75235f2d9888133
             "name": "exercice4_1",
             "request": "launch",
             "mainClass": "exercice4_1",
